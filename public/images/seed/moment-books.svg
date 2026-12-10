@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <rect width="800" height="800" fill="#FFFDFE"/>
+  <rect x="48" y="48" width="704" height="704" rx="28" fill="#F5E9EF"/>
+  <!-- Editorial Book Stack -->
+  <rect x="150" y="190" width="440" height="104" rx="14" fill="#24202A"/>
+  <text x="190" y="250" font-family="Georgia, serif" font-size="28" fill="#FFFDFE">The Design of Everyday Things</text>
+  <rect x="530" y="216" width="32" height="52" rx="6" fill="#D96B9A"/>
+
+  <rect x="190" y="314" width="460" height="104" rx="14" fill="#D96B9A"/>
+  <text x="230" y="374" font-family="sans-serif" font-weight="700" font-size="26" fill="#FFFDFE">STEAL LIKE AN ARTIST</text>
+  <rect x="590" y="340" width="28" height="52" rx="6" fill="#24202A"/>
+
+  <rect x="135" y="438" width="490" height="114" rx="14" fill="#E8C8D8" stroke="#24202A" stroke-width="2"/>
+  <text x="175" y="502" font-family="Georgia, serif" font-style="italic" font-size="30" fill="#24202A">Refactoring UI &amp; Typography</text>
+
+  <text x="400" y="640" text-anchor="middle" font-family="monospace" font-size="14" fill="#B93670" letter-spacing="3">WEEKEND READING STACK · 2026</text>
+</svg>

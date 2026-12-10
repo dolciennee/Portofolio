@@ -1,0 +1,74 @@
+%PDF-1.4
+1 0 obj << /Type /Catalog /Pages 2 0 R >> endobj
+2 0 obj << /Type /Pages /Kids [3 0 R] /Count 1 >> endobj
+3 0 obj << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 842] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >> endobj
+4 0 obj << /Length 1585 >> stream
+BT
+/F1 18 Tf
+54 768 Td
+(NONA - BEYOND THE CODE) Tj
+/F1 11 Tf
+0 -24 Td
+(Fullstack Web Developer & Creative Thinker) Tj
+0 -18 Td
+(Jakarta, Indonesia  |  hello@nona.dev  |  Portfolio Edition 2026) Tj
+0 -18 Td
+(________________________________________________________________________) Tj
+0 -18 Td
+(ABOUT) Tj
+0 -18 Td
+(Developer in progress blending Laravel + Blade + MySQL engineering with) Tj
+0 -18 Td
+(Creative Editorial UI direction to craft thoughtful, memorable web products.) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(CORE TOOLKIT) Tj
+0 -18 Td
+(- Backend: Laravel 10, PHP 8, MySQL, Eloquent ORM, REST APIs) Tj
+0 -18 Td
+(- Frontend: Semantic HTML5, Modern CSS Grid/Flexbox, Tailwind, JavaScript ES6+) Tj
+0 -18 Td
+(- Design: Figma, Editorial Typography, Design Systems, Art Direction) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(SELECTED WORKS) Tj
+0 -18 Td
+(1. Velvet Atelier - Editorial skincare e-commerce & Laravel inventory CMS) Tj
+0 -18 Td
+(2. Sura Journal - Digital reading club & curated magazine web platform) Tj
+0 -18 Td
+(3. Lumina Studio - Personal productivity & focus analytics dashboard) Tj
+0 -18 Td
+(4. Karsa Creative Fest - Event ticketing & instant QR pass check-in app) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(EXPERIENCE & EDUCATION) Tj
+0 -18 Td
+(- Freelance Web Developer & UI Designer \(2025 - Present\)) Tj
+0 -18 Td
+(- Frontend & Creative Tech Lead, Campus Innovation Community \(2024 - 2025\)) Tj
+0 -18 Td
+(- Informatics & Software Engineering Studies, Jakarta \(2023 - Present\)) Tj
+0 -18 Td
+() Tj
+0 -18 Td
+(Tip: Upload your real PDF CV anytime from the Laravel Admin Dashboard \(/admin\).) Tj
+0 -18 Td
+ET
+endstream endobj
+5 0 obj << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >> endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000001878 00000 n 
+trailer << /Size 6 /Root 1 0 R >>
+startxref
+1948
+%%EOF

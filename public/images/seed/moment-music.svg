@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#24202A"/>
+  <circle cx="620" cy="110" r="140" fill="#B93670" opacity="0.22"/>
+  <circle cx="140" cy="510" r="120" fill="#D96B9A" opacity="0.18"/>
+  <!-- Vinyl Sleeve -->
+  <rect x="130" y="130" width="310" height="340" rx="18" fill="#F5E9EF"/>
+  <rect x="160" y="160" width="250" height="180" rx="12" fill="#E8C8D8"/>
+  <circle cx="285" cy="250" r="60" fill="#B93670" opacity="0.85"/>
+  <circle cx="315" cy="250" r="38" fill="#FFFDFE" opacity="0.85"/>
+  <text x="162" y="388" font-family="Georgia, serif" font-style="italic" font-size="28" fill="#24202A">Late Night Lo-Fi</text>
+  <text x="162" y="420" font-family="monospace" font-size="12" fill="#B93670" letter-spacing="1.5">CODING PLAYLIST · VOL. 07</text>
+
+  <!-- Vinyl Record sliding out -->
+  <circle cx="510" cy="300" r="155" fill="#17141C" stroke="#3A3344" stroke-width="2"/>
+  <circle cx="510" cy="300" r="125" fill="none" stroke="#FFFDFE" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="510" cy="300" r="95" fill="none" stroke="#FFFDFE" stroke-opacity="0.08" stroke-width="1.5"/>
+  <circle cx="510" cy="300" r="56" fill="#D96B9A"/>
+  <circle cx="510" cy="300" r="10" fill="#24202A"/>
+  <text x="510" y="280" text-anchor="middle" font-family="monospace" font-size="9" fill="#FFFDFE">SIDE A</text>
+  <text x="510" y="330" text-anchor="middle" font-family="monospace" font-size="9" fill="#FFFDFE">33 RPM</text>
+</svg>
